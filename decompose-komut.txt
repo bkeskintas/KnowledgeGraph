@@ -1,0 +1,4 @@
+python decompose-wiki-dump-small.py \
+    --dump "trwiki-latest-pages-articles.xml.bz2" \
+    --titles "titles.txt" \
+    --out "output_pages"
